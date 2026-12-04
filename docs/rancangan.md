@@ -72,3 +72,20 @@ Pencarian transaksi direncanakan menggunakan algoritma Linear Search berdasarkan
 Pengembangan program akan dilakukan secara bertahap, dimulai dari pembuatan tampilan awal, penambahan menu, pencatatan transaksi, perhitungan saldo, pengurutan, hingga pencarian transaksi.
 
 Setiap fitur akan diuji setelah selesai dibuat agar program dapat berjalan sesuai tujuan.
+
+## 7. Pseudocode Program
+
+1. Mulai program.
+2. Tampilkan judul Program Pencatat Tabungan Pribadi.
+3. Tampilkan menu utama.
+4. Minta pengguna memilih menu.
+5. Jika pengguna memilih:
+   - **1. Tambah transaksi:** masukkan jenis transaksi, keterangan, dan nominal.
+   - **2. Tampilkan transaksi:** tampilkan seluruh transaksi yang tersimpan.
+   - **3. Hitung saldo:** hitung total uang masuk dikurangi total uang keluar.
+   - **4. Urutkan transaksi:** urutkan transaksi berdasarkan nominal.
+   - **5. Cari transaksi:** cari transaksi berdasarkan keterangan.
+   - **6. Keluar:** akhiri program.
+6. Jika pilihan tidak sesuai, tampilkan pesan kesalahan.
+7. Kembali ke menu utama selama pengguna belum memilih keluar.
+8. Selesai.
