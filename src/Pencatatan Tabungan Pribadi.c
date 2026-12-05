@@ -9,6 +9,20 @@ struct Tabungan {
 struct Tabungan data[100];
 int jumlahData = 0;
 
+void tambahTransaksi() {
+    int jenis;
+    printf("\nJenis Transaksi:\n");
+    printf("1. Uang Masuk\n");
+    printf("2. Uang Keluar\n");
+    printf("Pilih jenis transaksi: ");
+    scanf("%d", &jenis);
+
+    if (jenis != 1 && jenis != 2) {
+    printf("Jenis transaksi tidak valid.\n");
+    return;
+    }
+    }
+
     int main() {
 
         int pilihan;
@@ -34,7 +48,7 @@ int jumlahData = 0;
         printf("\nMasukkan pilihan menu: ");
         scanf("%d", &pilihan);
         if (pilihan == 1) {
-            printf("Kamu memilih Tambah Transaksi.\n");
+        tambahTransaksi();
         }
         else if (pilihan == 2) {
         printf("Kamu memilih Tampilkan Transaksi.\n");
