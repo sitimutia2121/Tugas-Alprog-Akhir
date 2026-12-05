@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <string.h>
 // menyimpan struktur data tabungan
 struct Tabungan {
     int jenis;
@@ -11,6 +12,10 @@ int jumlahData = 0;
 
 void tambahTransaksi() {
     int jenis;
+    char keterangan[50];
+    int nominal;
+
+
     printf("\nJenis Transaksi:\n");
     printf("1. Uang Masuk\n");
     printf("2. Uang Keluar\n");
@@ -20,7 +25,27 @@ void tambahTransaksi() {
     if (jenis != 1 && jenis != 2) {
     printf("Jenis transaksi tidak valid.\n");
     return;
+
     }
+
+    printf("Masukkan keterangan transaksi: ");
+    scanf(" %[^\n]", keterangan);
+
+    printf("Masukkan nominal transaksi: ");
+    scanf("%d", &nominal);
+
+    if (jumlahData >= 100) {
+    printf("Data transaksi sudah penuh.\n");
+    return;
+    }
+    
+    data[jumlahData].jenis = jenis;
+    strcpy(data[jumlahData].keterangan, keterangan);
+    data[jumlahData].nominal = nominal;
+    jumlahData++;
+
+    printf("Transaksi berhasil ditambahkan!\n");
+
     }
 
     int main() {
