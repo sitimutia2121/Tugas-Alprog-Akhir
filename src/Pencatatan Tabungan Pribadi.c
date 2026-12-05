@@ -1,4 +1,13 @@
 #include <stdio.h>
+// menyimpan struktur data tabungan
+struct Tabungan {
+    int jenis;
+    char keterangan[50];
+    int nominal;
+};
+
+struct Tabungan data[100];
+int jumlahData = 0;
 
 int main() {
 
