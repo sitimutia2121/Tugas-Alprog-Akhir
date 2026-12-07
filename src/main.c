@@ -33,6 +33,11 @@ void tambahTransaksi() {
     printf("Masukkan nominal transaksi: ");
     scanf("%d", &nominal);
 
+        if (nominal <= 0) {
+        printf("Nominal harus lebih dari 0.\n");
+        return;
+    }
+
     if (jumlahData >= 100) {
         printf("Data transaksi sudah penuh.\n");
     return;
@@ -105,6 +110,43 @@ void tambahTransaksi() {
 
     printf("Transaksi berhasil diurutkan!\n");
     tampilkanTransaksi();
+    }
+
+void cariTransaksi() {
+        if (jumlahData == 0) {
+        printf("Belum ada transaksi untuk dicari.\n");
+        return;
+    }
+
+    char cari[50];
+    int ditemukan = 0;
+
+    printf("Masukkan keterangan yang ingin dicari: ");
+    scanf(" %[^\n]", cari);
+
+    for (int i = 0; i < jumlahData; i++) {
+        if (strcmp(data[i].keterangan, cari) == 0) {
+            printf("\nTransaksi ditemukan!\n");
+
+            if (data[i].jenis == 1) {
+                printf("Jenis: Uang Masuk\n");
+            }
+            else {
+                printf("Jenis: Uang Keluar\n");
+            }
+
+            printf("Keterangan: %s\n", data[i].keterangan);
+            printf("Nominal: Rp%d\n", data[i].nominal);
+
+            ditemukan = 1;
+            break;
+        }
+    }
+
+    if (ditemukan == 0) {
+        printf("Transaksi tidak ditemukan.\n");
+    }
+
 }
 
     int main() {
@@ -133,19 +175,19 @@ void tambahTransaksi() {
         scanf("%d", &pilihan);
         if (pilihan == 1) {
         tambahTransaksi();
-    }
+}
         else if (pilihan == 2) {
         tampilkanTransaksi();
-    }
+}
         else if (pilihan == 3) {
         hitungSaldo();
-    }
+}
         else if (pilihan == 4) {
         urutkanTransaksi();
-    }
+}
         else if (pilihan == 5) {
-        printf("Kamu memilih Cari Transaksi.\n");
-    }
+    cariTransaksi();
+}
         else if (pilihan == 6) {    
         printf("Kamu memilih Keluar.\n");
     }    
@@ -157,3 +199,4 @@ void tambahTransaksi() {
 
         return 0;
     }
+    
