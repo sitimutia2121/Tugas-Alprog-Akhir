@@ -80,12 +80,12 @@ Setiap fitur akan diuji setelah selesai dibuat agar program dapat berjalan sesua
 3. Tampilkan menu utama.
 4. Minta pengguna memilih menu.
 5. Jika pengguna memilih:
-   - **1. Tambah transaksi:** masukkan jenis transaksi, keterangan, dan nominal.
-   - **2. Tampilkan transaksi:** tampilkan seluruh transaksi yang tersimpan.
-   - **3. Hitung saldo:** hitung total uang masuk dikurangi total uang keluar.
-   - **4. Urutkan transaksi:** urutkan transaksi berdasarkan nominal.
-   - **5. Cari transaksi:** cari transaksi berdasarkan keterangan.
-   - **6. Keluar:** akhiri program.
+   - 1. Tambah transaksi: masukkan jenis transaksi, keterangan, dan nominal.
+   - 2. Tampilkan transaksi: tampilkan seluruh transaksi yang tersimpan.
+   - 3. Hitung saldo: hitung total uang masuk dikurangi total uang keluar.
+   - 4. Urutkan transaksi: urutkan transaksi berdasarkan nominal.
+   - 5. Cari transaksi: cari transaksi berdasarkan keterangan.
+   - 6. Keluar: akhiri program.
 6. Jika pilihan tidak sesuai, tampilkan pesan kesalahan.
 7. Kembali ke menu utama selama pengguna belum memilih keluar.
 8. Selesai.
