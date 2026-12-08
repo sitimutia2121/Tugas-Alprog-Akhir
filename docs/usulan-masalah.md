@@ -21,7 +21,9 @@ Program ini berfokus pada dua jenis transaksi, yaitu:
 - Uang masuk, seperti uang saku, pemberian orang tua, atau tambahan tabungan.
 - Uang keluar, seperti pembelian makanan, alat tulis, atau kebutuhan pribadi.
 
-**Catatan pengalaman pengguna:** Bagian ini perlu disesuaikan dengan pengalaman atau pengamatan nyata. Contohnya, apakah kamu pernah lupa mencatat pengeluaran atau kesulitan mengetahui sisa uang setelah beberapa kali melakukan transaksi.
+Berdasarkan pengalaman pribadi, saya menggunakan beberapa rekening bank dan dompet digital untuk melakukan transaksi sehari-hari. Hal tersebut terkadang membuat saya kesulitan mengetahui jumlah keseluruhan uang yang masuk dan keluar karena riwayat transaksi tersebar di beberapa aplikasi.
+
+Saya juga kesulitan mengetahui total pengeluaran setiap bulan karena harus memeriksa transaksi dari masing-masing aplikasi secara terpisah. Oleh karena itu, saya ingin membuat program sederhana yang dapat membantu mencatat pemasukan dan pengeluaran dalam satu tempat agar lebih mudah dipantau.
 
 ### 4. Solusi yang Ditawarkan
 

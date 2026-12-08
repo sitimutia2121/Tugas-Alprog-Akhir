@@ -77,15 +77,22 @@ Setiap fitur akan diuji setelah selesai dibuat agar program dapat berjalan sesua
 
 1. Mulai program.
 2. Tampilkan judul Program Pencatat Tabungan Pribadi.
-3. Tampilkan menu utama.
-4. Minta pengguna memilih menu.
-5. Jika pengguna memilih:
-   - 1. Tambah transaksi: masukkan jenis transaksi, keterangan, dan nominal.
-   - 2. Tampilkan transaksi: tampilkan seluruh transaksi yang tersimpan.
-   - 3. Hitung saldo: hitung total uang masuk dikurangi total uang keluar.
-   - 4. Urutkan transaksi: urutkan transaksi berdasarkan nominal.
-   - 5. Cari transaksi: cari transaksi berdasarkan keterangan.
-   - 6. Keluar: akhiri program.
-6. Jika pilihan tidak sesuai, tampilkan pesan kesalahan.
-7. Kembali ke menu utama selama pengguna belum memilih keluar.
-8. Selesai.
+3. Tampilkan menu utama yang terdiri dari enam pilihan.
+4. Minta pengguna memasukkan pilihan menu.
+5. Periksa pilihan yang dimasukkan:
+   - Jika memilih 1, jalankan proses tambah transaksi:
+     - Masukkan jenis transaksi.
+     - Periksa apakah jenis transaksi berupa uang masuk atau uang keluar.
+     - Jika jenis tidak valid, tampilkan pesan kesalahan.
+     - Masukkan keterangan dan nominal transaksi.
+     - Periksa apakah nominal lebih dari nol.
+     - Periksa apakah kapasitas data masih tersedia.
+     - Jika valid, simpan transaksi ke dalam array.
+   - Jika memilih 2, tampilkan seluruh transaksi yang tersimpan. Jika belum ada transaksi, tampilkan pesan bahwa data masih kosong.
+   - Jika memilih 3, hitung saldo dengan mengurangi total uang keluar dari total uang masuk.
+   - Jika memilih 4, urutkan transaksi berdasarkan nominal menggunakan Bubble Sort.
+   - Jika memilih 5, cari transaksi berdasarkan keterangan menggunakan Linear Search.
+   - Jika memilih 6, akhiri program.
+   - Jika pilihan tidak sesuai, tampilkan pesan bahwa pilihan tidak valid.
+6. Tampilkan kembali menu utama selama pengguna belum memilih keluar.
+7. Selesai.

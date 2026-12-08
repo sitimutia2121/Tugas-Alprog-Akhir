@@ -171,8 +171,20 @@ void cariTransaksi() {
         printf("5. Cari Transaksi\n");
         printf("6. Keluar\n");
 
-        printf("\nMasukkan pilihan menu: ");
-        scanf("%d", &pilihan);
+char input[20];
+
+printf("\nMasukkan pilihan menu: ");
+
+if (fgets(input, sizeof(input), stdin) == NULL) {
+    printf("\nInput berakhir.\n");
+    break;
+}
+
+if (sscanf(input, "%d", &pilihan) != 1) {
+    printf("Pilihan harus berupa angka.\n");
+    pilihan = 0;
+}
+
         if (pilihan == 1) {
         tambahTransaksi();
 }
@@ -199,4 +211,3 @@ void cariTransaksi() {
 
         return 0;
     }
-    
