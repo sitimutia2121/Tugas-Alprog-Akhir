@@ -108,4 +108,4 @@ Kedua library tersebut merupakan library standar bahasa C dan tidak memerlukan i
 
 Video demonstrasi program akan ditambahkan setelah proses perekaman dan pengunggahan selesai.
 
-Link video: Belum tersedia.
+[Link video:](https://www.instagram.com/reel/Dgtz6g9SGK5VfuRfdP0Ce8qVIdT9Wz7R-3aTJ40/?jplx=enpvYmdyOWxqNjEy)
